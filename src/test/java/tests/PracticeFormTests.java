@@ -55,7 +55,6 @@ public class PracticeFormTests extends BaseTest {
             registrationPage.getResultCell("Picture").shouldHave(text(PICTURE));
             registrationPage.getResultCell("Address").shouldHave(text(CURRENT_ADDRESS));
             registrationPage.getResultCell("State and City").shouldHave(text(STATE + " " + CITY));
-
         });
     }
 

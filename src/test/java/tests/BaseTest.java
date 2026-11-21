@@ -19,7 +19,7 @@ public class BaseTest {
     public static void startUp() {
         Configuration.pageLoadStrategy = "eager";
         Configuration.browser = System.getProperty("browser", "chrome");
-        Configuration.browserVersion = System.getProperty("browser_version", "151.0");
+        Configuration.browserVersion = System.getProperty("browser_version", "158.0");
         Configuration.browserSize = System.getProperty("browser_size", "1920x1080");
         Configuration.baseUrl = System.getProperty("base-url","https://demoqa.com"); // в переменную
         Configuration.headless = Boolean.parseBoolean(System.getProperty("headless", "false")); // в переменную
